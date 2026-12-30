@@ -1,0 +1,10 @@
+# never publish: router backups contain keys, passwords and serial numbers
+backups/
+config.txt
+full_info.txt
+*.incomplete
+
+__pycache__/
+venv/
+tmp/
+outdir/
